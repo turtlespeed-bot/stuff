@@ -1,0 +1,11 @@
+Tag,Part,Qty,Species,T mm,W mm,L mm,Rough pieces,Rough thickness,Rough W mm,Rough L mm,Bd ft,Notes
+A,"Top frame, long rails",2,Black cherry,28,60,520,2,5/4,70,570,1.07,"Half-laps at the corners, 6 mm panel groove."
+B,"Top frame, short rails",2,Black cherry,28,60,420,2,5/4,70,470,0.89,"Half-laps at the corners, 6 mm panel groove."
+C,Top panel,1,Hinoki or Port Orford cedar,12,312,412,2,4/4,220,460,2.18,"Glue up two boards, then rebate the edges to fit the groove. Grain runs the long way."
+D,Legs,4,Black cherry,40,40,560,4,8/4,50,610,2.63,Tenon goes up through the frame lap and is wedged. 3 mm chamfer.
+E,"Aprons, long",2,Black cherry,20,60,450,2,4/4,70,500,0.75,15 mm stub tenons each end.
+F,"Aprons, short",2,Black cherry,20,60,350,2,4/4,70,400,0.6,15 mm stub tenons each end.
+G,Side stretchers,2,Black cherry,22,45,410,2,4/4,55,460,0.54,Wedged through-tenons. 4 mm housings for the slats.
+H,Shelf slats,8,Hinoki or Port Orford cedar,12,30,460,2,4/4,180,510,1.98,Rip four slats from each rough board. Glue only the centre slat.
+I,Wedges,16,Black walnut,5,22,50,1,4/4,80,250,0.22,"8 for the legs, 8 for the stretchers."
+,Total,,,,,,,,,,10.9,Order about 14 bd ft with 25% for waste.

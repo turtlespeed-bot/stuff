@@ -1,0 +1,14 @@
+Tag,Part,Qty,Species,T mm,W mm,L mm,Rough pieces,Rough thickness,Rough W mm,Rough L mm,Bd ft,Notes
+A,"Top, glued up",1,Hard maple,65,550,1400,13,8/4,80,1500,33.58,"13 strips about 45 mm thick, glued face to face on edge."
+B,Legs,4,White oak or ash,75,75,783,8,8/4,85,840,12.3,Two pieces per leg. Inside faces taper from 75 to 65 mm at the foot.
+C,Upper rails,2,White oak or ash,45,80,560,2,8/4,90,610,2.36,Wedged through-tenons.
+D,Lower rails,2,White oak or ash,45,60,560,2,8/4,70,610,1.84,Wedged through-tenons. Stretchers tenon through them.
+E,"Stretchers, front and back",2,White oak or ash,40,100,1260,2,8/4,110,1350,6.39,10 mm rebate on the inside top edge for the slats. Tusk mortise each end.
+F,Shelf slats,10,White oak or ash,18,80,390,10,4/4,90,440,4.26,Drop into the stretcher rebates with small gaps.
+G,Battens,2,White oak or ash,45,42,510,2,8/4,50,560,1.21,"Dovetail 30 mm into the top, 12 mm showing."
+H,Face vise chop,1,Black walnut,50,140,760,1,12/4,150,820,3.97,Screws 520 mm apart.
+I,Vise nut block,1,White oak or ash,60,75,760,1,12/4,85,820,2.25,Glued under the front edge of the top. Nuts mortised in.
+J,Tusks,4,Black walnut,20,30,140,4,4/4,40,190,0.33,Taper 1:8.
+K,Wedges,16,Black walnut,6,28,70,1,4/4,100,300,0.32,Two per through-tenon.
+L,Locating pins,4,"Oak dowel, 12 mm",12,12,100,,,,,,"Glued in the rails, loose in the battens."
+,Total,,,,,,,,,,68.8,Order about 87 bd ft with 25% for waste.
